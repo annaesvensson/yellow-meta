@@ -1,6 +1,6 @@
 # Meta 1.0.1
 
-Metadata för människor och maskiner. Utvecklad av Anna Svensson.
+Metadata för människor och maskiner. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

@@ -1,6 +1,6 @@
 # Meta 1.0.1
 
-Meta data for humans and machines. Developed by Anna Svensson.
+Meta data for humans and machines. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
