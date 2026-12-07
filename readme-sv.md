@@ -52,7 +52,7 @@ Layoutfil med ytterligare metadata för sökmotorer:
     <meta charset="utf-8" />
     <meta name="description" content="<?php echo $this->yellow->page->getHtml("description") ?>" />
     <meta name="author" content="<?php echo $this->yellow->page->getHtml("author") ?>" />
-    <meta name="generator" content="Datenstrom Yellow" />
+    <meta name="generator" content="Yellow" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index, follow" />
     <?php echo $this->yellow->page->getExtraHtml("header") ?>
@@ -68,7 +68,7 @@ Layoutfil med ytterligare metadata för Mastodon:
     <meta charset="utf-8" />
     <meta name="description" content="<?php echo $this->yellow->page->getHtml("description") ?>" />
     <meta name="author" content="<?php echo $this->yellow->page->getHtml("author") ?>" />
-    <meta name="generator" content="Datenstrom Yellow" />
+    <meta name="generator" content="Yellow" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="me" href="https://mastodon.social/@datenstrom" />
     <?php echo $this->yellow->page->getExtraHtml("header") ?>
@@ -88,5 +88,3 @@ Följande filer kan anpassas:
 ## Tack
 
 Detta tillägg innehåller bidrag från Steffen Schultz. Tack för ett bra jobb.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

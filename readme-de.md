@@ -52,7 +52,7 @@ Layoutdatei mit zusätzlichen Metadaten für Suchmaschinen:
     <meta charset="utf-8" />
     <meta name="description" content="<?php echo $this->yellow->page->getHtml("description") ?>" />
     <meta name="author" content="<?php echo $this->yellow->page->getHtml("author") ?>" />
-    <meta name="generator" content="Datenstrom Yellow" />
+    <meta name="generator" content="Yellow" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index, follow" />
     <?php echo $this->yellow->page->getExtraHtml("header") ?>
@@ -68,7 +68,7 @@ Layoutdatei mit zusätzlichen Metadaten für Mastodon:
     <meta charset="utf-8" />
     <meta name="description" content="<?php echo $this->yellow->page->getHtml("description") ?>" />
     <meta name="author" content="<?php echo $this->yellow->page->getHtml("author") ?>" />
-    <meta name="generator" content="Datenstrom Yellow" />
+    <meta name="generator" content="Yellow" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="me" href="https://mastodon.social/@datenstrom" />
     <?php echo $this->yellow->page->getExtraHtml("header") ?>
@@ -88,5 +88,3 @@ Die folgenden Dateien können angepasst werden:
 ## Danksagung
 
 Diese Erweiterung enthält Beiträge von Steffen Schultz. Danke für die gute Arbeit.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
