@@ -70,7 +70,7 @@ Layoutfil med ytterligare metadata för Mastodon:
     <meta name="author" content="<?php echo $this->yellow->page->getHtml("author") ?>" />
     <meta name="generator" content="Yellow" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="me" href="https://mastodon.social/@yellowcms" />
+    <link rel="me" href="https://mastodon.social/@yellow" />
     <?php echo $this->yellow->page->getExtraHtml("header") ?>
     </head>
     ...
